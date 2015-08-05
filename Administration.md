@@ -1,3 +1,3 @@
-Go to http://<hostname>/admin/. Login as superuser.
+Go to http://&lt;hostname&gt;/admin/. Login as superuser.
 
 It should pretty much speak for itself here.
